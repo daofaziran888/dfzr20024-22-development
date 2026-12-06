@@ -6,6 +6,8 @@ from app.services.book import BookService
 from app.services.restore import RestoreService
 from app.services.paper_test import PaperTestService
 from app.services.scan_batch import ScanBatchService
+from app.services.scan_page import ScanPageService
+from app.services.scan_import import ScanImportService
 from app.services.version_diff import VersionDiffService
 from app.services.storage import StorageService
 from app.services.lend import LendService
@@ -28,6 +30,8 @@ SERVICES: dict[str, BaseModuleService] = {
     "restore": RestoreService(),
     "paper_test": PaperTestService(),
     "scan_batch": ScanBatchService(),
+    "scan_page": ScanPageService(),
+    "scan_import": ScanImportService(),
     "version_diff": VersionDiffService(),
     "storage": StorageService(),
     "lend": LendService(),

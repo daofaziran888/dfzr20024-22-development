@@ -251,3 +251,90 @@ h2 {
     max-height: 90dvh;
   }
 }
+
+/* 扫描明细导入与数字发布工作流 */
+.modal-wide {
+  width: min(960px, 100%);
+}
+.import-form,
+.import-result {
+  margin: 12px 0;
+}
+.import-history {
+  margin-top: 18px;
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.import-history h4 {
+  margin: 0 0 8px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+.badge-通过,
+.badge-全部成功 {
+  background: #e3f4e8;
+  color: #17643a;
+  border-color: #a7d8b8;
+}
+.badge-待复核,
+.badge-部分成功 {
+  background: #fdf3dd;
+  color: #8a5a12;
+  border-color: #eccb8a;
+}
+.badge-跳过 {
+  background: #eef1f4;
+  color: #4b5563;
+  border-color: #cbd2da;
+}
+.badge-失败,
+.badge-全部失败,
+.badge-已撤回 {
+  background: #fde7e7;
+  color: #9b2226;
+  border-color: #e7b0b0;
+}
+.ok-text {
+  color: #17643a;
+  font-weight: 600;
+}
+.workflow-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 18px;
+}
+.workflow-card h3 {
+  margin: 0 0 12px;
+}
+.catalog-summary {
+  display: flex;
+  gap: 18px;
+  font-size: 13px;
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+.evaluation {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.version-pick select {
+  padding: 4px 6px;
+  border: 1px solid #9eafa4;
+  border-radius: 6px;
+  max-width: 220px;
+}
+.analysis-form select {
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 13px;
+  min-width: 200px;
+}

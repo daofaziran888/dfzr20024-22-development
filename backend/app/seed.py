@@ -53,7 +53,26 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
         {"id": 2, "status": "已确认", "pending": False, "abnormal": False,
          "古籍编号": "BK-0002", "扫描页数": "412", "分辨率": "400dpi", "文件格式": "JPEG2000",
          "扫描日期": "2026-07-15", "设备编号": "SCAN-A02", "操作员": "王磊"},
+        {"id": 3, "status": "已确认", "pending": False, "abnormal": False,
+         "古籍编号": "BK-0001", "扫描页数": "10", "分辨率": "600dpi", "文件格式": "TIFF",
+         "扫描日期": "2026-11-20", "设备编号": "SCAN-A01", "操作员": "王磊",
+         "批次编号": "S1", "备注": "甲册第1至10页首轮扫描"},
+        {"id": 4, "status": "已确认", "pending": False, "abnormal": False,
+         "古籍编号": "BK-0001", "扫描页数": "6", "分辨率": "600dpi", "文件格式": "TIFF",
+         "扫描日期": "2026-12-02", "设备编号": "SCAN-A01", "操作员": "王磊",
+         "批次编号": "S2", "备注": "含第5页重扫新图及第11至15页，待导入验收清单"},
     ],
+    "scan_page": [
+        {"id": page_id, "status": "已验收", "pending": False, "abnormal": False,
+         "古籍编号": "BK-0001", "扫描批ID": 3, "批次编号": "S1",
+         "页号": str(page_no), "图像标识": f"S1-BK0001-P{page_no:03d}.tif",
+         "分辨率": "600dpi", "文件名": f"S1-BK0001-P{page_no:03d}.tif",
+         "来源类型": "首轮扫描", "验收结果": "通过", "验收说明": "逐页核验通过",
+         "导入批次ID": None, "导入时间": "2026-11-20 10:30:00",
+         "验收时间": "2026-11-20 11:00:00"}
+        for page_id, page_no in enumerate(range(1, 11), start=1)
+    ],
+    "scan_import": [],
     "version_diff": [
         {"id": 1, "status": "已确认", "pending": False, "abnormal": False,
          "古籍编号": "BK-0003", "对照版本": "宋本杜工部集（国家图书馆藏）",
